@@ -29,11 +29,11 @@ classes: wide
   <div style="flex: 1; min-width: 300px;" markdown="1">
 
     
-**Hi there! My name is Jo, and I like sending things up into space.** I am an undergraduate Physics student with an interest in high-altitude instrumentation and atmospheric sciences. My most recent project involved measuring how ultraviolet and infrared radiation changes during a total solar eclipse.
+**Hi there! My name is Jo, and I like sending things up into space.** I currently study Physics at the undergraduate level. My research interests are in high-altitude instrumentation and planetary and space sciences. My latest project involved measuring how ultraviolet and infrared radiation changes during a total solar eclipse.
 
 Currently, I am an Administrative Assistant at Central Washington University, where I proudly support students, staff, and faculty across the natural and social sciences.
 
-In my spare time, I enjoy life with my wife, child, and three cats. I love learning about the arts and humanities, as well as the social and natural sciences. I fill my free time with road and gravel cycling, watercolor painting, Chinese calligraphy, and knitting/sewing. I'd love a chance to practice one of the four languages that I know.
+In my spare time, I love learning about the arts and humanities, as well as the social and natural sciences. While enjoying life with my family, I fill my free time with road cycling, watercolor painting, Chinese calligraphy, knitting, and sewing. I'd love a chance to practice one of the four languages that I know.
 
   </div>
 </div>
