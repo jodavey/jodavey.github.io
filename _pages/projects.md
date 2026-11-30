@@ -146,7 +146,7 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="https://eclipse.montana.edu/">
-  <img src="/assets/images/balloon-group.jpg/" alt="Eclipse thumbnail">
+  <img src="/assets/images/balloon-group.jpg" alt="Eclipse thumbnail">
   </a>
   </div>
   <div class="projects-project-row-content">
@@ -158,7 +158,7 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="https://www.instagram.com/p/C5wGESuxnNP/">
-  <img src="/assets/images/monarch-group.jpg/" alt="Eclipse thumbnail">
+  <img src="/assets/images/monarch-group.jpg" alt="Eclipse thumbnail">
   </a>
   </div>
   <div class="projects-project-row-content">
