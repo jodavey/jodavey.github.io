@@ -36,14 +36,14 @@ classes: wide
   </a>
   </div>
   <div class="projects-project-row-content">
-  <h2><a href="https://eclipse.montana.edu/">Nationwide Eclipse Ballooning Porject</a></h2>  
+  <h2><a href="https://eclipse.montana.edu/">Nationwide Eclipse Ballooning Project</a></h2>  
   <p>Deployed weather balloons during an annular and total solar eclipse to measure atmospheric waves as part of a NASA-funded program.</p>      </div>
 </div>
 
 <!-- Rocketry -->
 <div class="projects-project-row">
   <div class="projects-project-row-image">
-  <a href="https://www.instagram.com/p/C5wGESuxnNP/">
+  <a href="https://www.instagram.com/wildcatrocketry/">
   <img src="/assets/images/monarch-group.jpg" alt="Photo of Monarch group in Huntsville, AL">
   </a>
   </div>
@@ -55,9 +55,9 @@ classes: wide
 <!-- Homelab -->
 <div class="projects-project-row">
   <div class="projects-project-row-image">
-  <!--<a href="/projects/uv-ir-sensors/">-->
-  <!--<img src="/assets/images/eclipse.jpg" alt="Eclipse thumbnail">-->
-  </a>
+  <!--<a href="/projects/uv-ir-sensors/">
+  <img src="/assets/images/eclipse.jpg" alt="Eclipse thumbnail">
+  </a>-->
   </div>
   <div class="projects-project-row-content">
   <h2><!--<a href="/projects/uv-ir-sensors/"></a>-->Homelab</h2>
