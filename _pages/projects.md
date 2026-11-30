@@ -18,12 +18,12 @@ classes: wide
 <!-- Eclipse -->
 <div class="projects-project-row">
   <div class="projects-project-row-image">
-  <a href="/projects/uv-ir-sensors/">
+  <a href="/projects/measuring-uv-ir/">
   <img src="/assets/images/eclipse.jpg" alt="Photo of totality of 2024 total solar eclipse in Lake Tawakoni, TX">
   </a>
   </div>
   <div class="projects-project-row-content">
-  <h2><a href="/projects/uv-ir-sensors/">Low-cost eclipse UV/IR telemetry</a></h2>
+  <h2><a href="/projects/measuring-uv-ir/">Low-cost eclipse UV/IR telemetry</a></h2>
     
   <p>Developed and deployed payload telemetry to measure high-altitude changes in UV and IR radiation during a total solar eclipse.</p>      </div>
 </div>
