@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Joseph Gabriel Davey"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Hi there! I'm Jo, and I love sending things into space."
+  bio    : "I'm Jo and I love sending things into space."
   links:
   #  - label: "More about me"
   #    icon: "fas fa-fw fa-link"
