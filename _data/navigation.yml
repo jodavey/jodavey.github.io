@@ -9,3 +9,8 @@ main:
     url: /about/
   - title: "Projects"
     url: /projects/
+#    children:
+#      - title: "Low-cost eclipse UV/IR telemetry"
+#        url: /projects/measuring-uv-ir/
+#      - title: "Nationwide Eclipse Ballooning Project"
+#        url: /projects/nationwde-eclipse-ballooning-project/
