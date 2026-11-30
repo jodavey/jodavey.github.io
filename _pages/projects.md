@@ -163,7 +163,7 @@ classes: wide
   </div>
   <div class="projects-project-row-content">
   <h2><a href="https://www.instagram.com/p/C5wGESuxnNP/">Monarch Rocket</a></h2> 
-  <p>Supported team development of 9.6 ft high-powered rocket for NASA's 2024 University Student Launch Initiative.</p>      </div>
+  <p>Supported development of 9.6 ft high-powered rocket for NASA's 2024 University Student Launch Initiative.</p>      </div>
 </div>
 
 <!-- Homelab -->
