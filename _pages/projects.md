@@ -133,7 +133,7 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="/projects/uv-ir-sensors/">
-  <img src="/assets/images/eclipse.jpg" alt="Eclipse thumbnail">
+  <img src="/assets/images/eclipse.jpg" alt="Photo of totality of 2024 total solar eclipse in Lake Tawakoni, TX">
   </a>
   </div>
   <div class="projects-project-row-content">
@@ -146,7 +146,7 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="https://eclipse.montana.edu/">
-  <img src="/assets/images/balloon-group.jpg" alt="Eclipse thumbnail">
+  <img src="/assets/images/balloon-group.jpg" alt="Photo of Balloon group members in Lake Tawakoni, TX">
   </a>
   </div>
   <div class="projects-project-row-content">
@@ -158,7 +158,7 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="https://www.instagram.com/p/C5wGESuxnNP/">
-  <img src="/assets/images/monarch-group.jpg" alt="Eclipse thumbnail">
+  <img src="/assets/images/monarch-group.jpg" alt="Photo of Monarch group in Huntsville, AL">
   </a>
   </div>
   <div class="projects-project-row-content">
