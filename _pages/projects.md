@@ -146,11 +146,11 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="https://eclipse.montana.edu/">
-  <img src="/assets/images/eclipse.jpg" alt="Eclipse thumbnail">
+  <img src="/assets/images/balloon-group.jpg/" alt="Eclipse thumbnail">
   </a>
   </div>
   <div class="projects-project-row-content">
-  <h2><a href="/projects/uv-ir-sensors/">Nationwide Eclipse Ballooning Porject</a></h2>  
+  <h2><a href="https://eclipse.montana.edu/">Nationwide Eclipse Ballooning Porject</a></h2>  
   <p>Deployed weather balloons during an annular and total solar eclipse to measure atmospheric waves as part of a NASA-funded program.</p>      </div>
 </div>
 
@@ -158,11 +158,11 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="https://www.instagram.com/p/C5wGESuxnNP/">
-  <img src="/assets/images/monarch-group.jpg" alt="Eclipse thumbnail">
+  <img src="/assets/images/monarch-group.jpg/" alt="Eclipse thumbnail">
   </a>
   </div>
   <div class="projects-project-row-content">
-  <h2><a href="/projects/uv-ir-sensors/">Monarch Rocket</a></h2> 
+  <h2><a href="https://www.instagram.com/p/C5wGESuxnNP/">Monarch Rocket</a></h2> 
   <p>Supported team development of 9.6 ft high-powered rocket for NASA's 2024 University Student Launch Initiative.</p>      </div>
 </div>
 
@@ -174,7 +174,7 @@ classes: wide
   </a>
   </div>
   <div class="projects-project-row-content">
-  <h2><a href="/projects/uv-ir-sensors/">Homelab</a></h2>
+  <h2><!--<a href="/projects/uv-ir-sensors/"></a>-->Homelab</h2>
     
   <p>Developing a SOHO network environment to simulate enterprise environments for learning, experimentation, and self-hosting software..</p>      </div>
 </div>
