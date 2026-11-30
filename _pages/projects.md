@@ -175,6 +175,5 @@ classes: wide
   </div>
   <div class="projects-project-row-content">
   <h2><!--<a href="/projects/uv-ir-sensors/"></a>-->Homelab</h2>
-    
-  <p>Developing a SOHO network environment to simulate enterprise environments for learning, experimentation, and self-hosting software..</p>      </div>
+  <p>Developing a SOHO network environment to simulate enterprise environments for learning, experimentation, and self-hosting software.</p>      </div>
 </div>
