@@ -56,7 +56,7 @@ classes: wide
 <div class="projects-project-row">
   <div class="projects-project-row-image">
   <a href="/projects/homelab/">
-  <img src="/assets/images/homelab-image.jpg" alt="Screenshot of Cisco Packet Tracer network diagram.">
+  <img src="/assets/images/homelab-image.png" alt="Screenshot of Cisco Packet Tracer network diagram.">
   </a>
   </div>
   <div class="projects-project-row-content">
