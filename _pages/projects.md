@@ -55,11 +55,11 @@ classes: wide
 <!-- Homelab -->
 <div class="projects-project-row">
   <div class="projects-project-row-image">
-  <!--<a href="/projects/uv-ir-sensors/">
-  <img src="/assets/images/eclipse.jpg" alt="Eclipse thumbnail">
+  <a href="/projects/homelab/">
+  <img src="/assets/images/homelab-image.jpg" alt="Screenshot of Cisco Packet Tracer network diagram.">
   </a>-->
   </div>
   <div class="projects-project-row-content">
-  <h2><!--<a href="/projects/uv-ir-sensors/"></a>-->Homelab</h2>
+  <h2><a href="/projects/homelab/"></a>Homelab</h2>
   <p>Developing a SOHO network environment to simulate enterprise environments for learning, experimentation, and self-hosting software.</p>      </div>
 </div>
