@@ -9,8 +9,12 @@ main:
     url: /about/
   - title: "Projects"
     url: /projects/
-#    children:
-#      - title: "Low-cost eclipse UV/IR telemetry"
-#        url: /projects/measuring-uv-ir/
-#      - title: "Nationwide Eclipse Ballooning Project"
-#        url: /projects/nationwde-eclipse-ballooning-project/
+    children:
+      - title: "Measuring Ultraviolet and Infrared Radiation During a Total Solar Eclipse"
+        url: /projects/measuring-uv-ir/
+      - title: "Nationwide Eclipse Ballooning Project"
+        url: /projects/nationwde-eclipse-ballooning-project/
+      - title: "Monarch High-Powered Rocket"
+        url: /projects/monarch/
+      - title: "Homelab"
+        url: /projects/homelab/
