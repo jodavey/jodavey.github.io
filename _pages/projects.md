@@ -48,7 +48,7 @@ classes: wide
   </a>
   </div>
   <div class="projects-project-row-content">
-  <h2><a href="https://www.instagram.com/p/C5wGESuxnNP/"><i>Monarch</i>i> High-Powered Rocket</a></h2> 
+  <h2><a href="https://www.instagram.com/p/C5wGESuxnNP/"><i>Monarch</i> High-Powered Rocket</a></h2> 
   <p>Supported development of 9.6 ft high-powered rocket for NASA's 2024 University Student Launch Initiative.</p>      </div>
 </div>
 
