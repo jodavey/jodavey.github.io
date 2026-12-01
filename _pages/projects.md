@@ -61,5 +61,5 @@ classes: wide
   </div>
   <div class="projects-project-row-content">
   <h2><a href="/projects/homelab/"></a>Homelab</h2>
-  <p>Developing a SOHO network environment to simulate enterprise environments for learning, experimentation, and self-hosting software.</p>      </div>
+  <p>Developing a SOHO network (2018 - present) to self-host software and test enterprise configurations.</p>      </div>
 </div>
