@@ -4,7 +4,7 @@
 @charset "utf-8";
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
-/* Projects page components */
+/* PROJECTS LANDING PAGE components */
 .projects-masthead {
   position: relative;
   width: 100vw;
@@ -121,4 +121,25 @@
     flex: none;
     width: 100%;
   }
+}
+
+/* Individual PROJECT components */
+.project-content {
+  flex: 1;
+  text-align: left;
+}
+
+.project-content h2 {
+  margin-top: 0;
+  margin-bottom: 0.4em;
+  border-bottom: none;
+}
+
+.project-content h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-content p {
+  margin-bottom: 1.2em;
 }
