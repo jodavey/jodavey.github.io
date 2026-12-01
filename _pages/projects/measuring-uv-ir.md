@@ -14,10 +14,15 @@ author_profile: false
   
 
   
-  <i>This write-up details the end-to-end development of a high-altitude weather balloon payload, beginning as a class project in  Dr. ---'s PHYS --- Gateway to Space course, and expanding into independent undergraduate research under their continued mentorship</i>
 <h2>Mission Overview</h2>
-<p>lorem ipsum dolor sit amet</p>
+<p>
+  Hook (measurement, peak altitude, overarching scientific objective
+The objective of this project was to use scientific high-altitude ballooning as a platform to conduct atmospheric research into how different layers of the atmosphere scatter both ultraviolet and infrared radiation. The second flight of this involved an expansion of the investigation's criteria, where we sought to observe how a total solar eclipse affects the emission and intensity of ultraviolet and infrared radiation.
+</p>
+<p>This project began as a course deliverable for Dr. ---'s PHYS --- course, <i>Gateway to Space</i>. The project later became an independent research project with --- serving as faculty advisor, with a new objective of deploying the payload during the 2024 Total Solar Eclipse. I served as Mission Director, planning and leading the full cycle of the development of the payload. I also took an active role in the electronic hardware and coding, where I planned, soldered, and coded payload components and sensors using C++ and supporting Arduino and component libraries.</p>
+
 <h2>Payload Architecture & Design Constraints</h2>
+<p>Design criteria operational at 120,000 ft and in temperatures as low as -60°</p>
 <p>lorem ipsum dolor sit amet</p>
 
   
