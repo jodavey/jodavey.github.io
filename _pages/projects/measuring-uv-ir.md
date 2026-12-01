@@ -1,7 +1,7 @@
 ---
 permalink: /projects/measuring-uv-ir/
 title: "Measuring Ultraviolet and Infrared Radiation During a Total Solar Eclipse"
-author_profile: false
+author_profile: true
 classes: wide
 ---
 <div class="project-content">
