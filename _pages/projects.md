@@ -37,7 +37,7 @@ classes: wide
   </div>
   <div class="projects-project-row-content">
   <h2><a href="https://eclipse.montana.edu/">Nationwide Eclipse Ballooning Project</a></h2>  
-  <p>Deployed weather balloons during an annular and total solar eclipse to measure atmospheric waves as part of a NASA-funded program.</p>      </div>
+  <p>Deployed weather balloons during an annular and total solar eclipse to measure gravitational waves as part of a NASA-funded program.</p>      </div>
 </div>
 
 <!-- Rocketry -->
