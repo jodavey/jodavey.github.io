@@ -23,7 +23,7 @@ classes: wide
   <div style="flex: 0 0 240px; max-width: 100%; text-align: center;">
     <img src="/assets/images/about-photo.jpg" alt="Portrait of Jo" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.12); margin-bottom: 0.8em;">
       <p style="font-size: 0.9em; margin: 0;">
-      <a href="mailto:outreach@jodavey.net">outreach@jodavey.net</a>
+      outreach [at] jodavey.net
       </p>
   </div>
   <div style="flex: 1; min-width: 300px;" markdown="1">
