@@ -7,16 +7,16 @@ classes: wide
 <div class="project-content">
   <p><b>Role:</b> Undergraduate Researcher, Mission Director</p>
   <p><b>Timeline:</b> Fall 2023 - Spring 2024
-  Flight 1: PHYS 306 Project
-  Flight 2: Independent Undergraduate Research (Advisor: ---, PhD)
+  <br>Flight 1: PHYS 306 Project
+  <br>Flight 2: Independent Undergraduate Research (Advisor: ---, PhD)
   </p>
-  <p><b>Skills & Tools:</b></p>
-  <p><b>Links:</b> </p>
+  <p><b>Skills & Tools:</b> C++, I2C/SCI sensors, Excel</p>
+  <p><b>Links:</b> TBD</p>
   
 
   
 <h2>Mission Overview</h2>
-<p>The objective of this project was to use scientific high-altitude ballooning as a platform to conduct atmospheric research into how different layers of the atmosphere scatter both ultraviolet and infrared radiation. The second flight of this involved an expansion of the investigation's criteria, where we sought to observe how a total solar eclipse affects the emission and intensity of ultraviolet and infrared radiation.<br>
+<p>The objective of this project was to use scientific high-altitude ballooning as a platform to conduct atmospheric research into how different layers of the atmosphere scatter both ultraviolet and infrared radiation. The second flight of this involved an expansion of the investigation's criteria, where we sought to observe how a total solar eclipse affects the emission and intensity of ultraviolet and infrared radiation.<br><br>
 This project began as a course deliverable for Dr. ---'s PHYS --- <i>Gateway to Space</i> course. The project later became an independent research project with --- serving as faculty advisor, with a new objective of deploying the payload during the 2024 Total Solar Eclipse. I served as Mission Director, planning and leading the full cycle of the development of the payload. I also took an active role in the electronic hardware and coding, where I planned, soldered, and coded payload components and sensors using C++ and supporting Arduino and component libraries.</p>
 <h2>Payload Architecture & Design Constraints</h2>
 <p>The design criteria required the payload be operational at stratospheric conditions (120,000 ft, temperatures as low as -60°C). The UV and IR sensor suite, which were controlled through an Arduino Uno-based microcontroller programmed in C++, needed to provide consistent baseline telemetry throughout the duration of the flight. Instrument redundancy was also prioritized to guarantee continued readings if a sensor failed during the ascent.</p>
