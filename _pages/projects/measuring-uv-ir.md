@@ -21,7 +21,9 @@ This project began as a course deliverable for Dr. ---'s PHYS --- <i>Gateway to 
 <img src="/assets/projects/measuring-uv-ir/payload-launchpad.jpg" alt="Payload with UV and IR telemetry on launchpad in Lake Tawakoni, TX." style="width: 100%; max-width: 500px; height: auto; display: block; margin: 1rem auto">
 
 <h2>Payload Architecture & Design Constraints</h2>
-<p>The design criteria required the payload be operational at stratospheric conditions (120,000 ft, temperatures as low as -60°C). The UV and IR sensor suite, which were controlled through an Arduino Uno-based microcontroller programmed in C++, needed to provide consistent baseline telemetry throughout the duration of the flight. Instrument redundancy was also prioritized to guarantee continued readings if a sensor failed during the ascent.</p>
+<p>The design criteria required the payload be operational at stratospheric conditions, which included altitudes of up to 120,000 ft and  temperatures as low as -60°C. Another priority was instrument redundancy to guarantee continued readings if a sensor failed during the ascent.
+
+The UV and IR sensor suite, which were controlled through an Arduino Uno-based microcontroller programmed in C++, needed to provide consistent baseline telemetry throughout the duration of the flight. </p>
   
 <h2>Calibration and Pre-Flight Testing</h2>
 
